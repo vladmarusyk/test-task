@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "products-service"
+    static_configs:
+      - targets: ["products-service:8080"]
